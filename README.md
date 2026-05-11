@@ -1,7 +1,9 @@
 ## Computer Science Student currently in my 4th Semester | Passionate about AI and Software-Engineering processes.
 
 Languages: Python, Java
+
 Libraries: NumPy, TensorFlow, OpenCV, MediaPipe
+
 Tools: Git, VS Code, RemNote (Knowlege Management)
 
 Currently working on: https://github.com/PhilippZ553/CV_Project
