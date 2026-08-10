@@ -1,6 +1,6 @@
 ## Computer Science Student currently in my 4th Semester | Passionate about AI and Software-Engineering processes.
 
-Languages: Python, Java
+Languages: Python, Java, SQL
 
 Tools: Git, VS Code, Docker
 
