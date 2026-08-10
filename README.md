@@ -4,7 +4,7 @@ Languages: Python, Java
 
 Tools: Git, VS Code, Docker
 
-Currently working on: [https://github.com/PhilippZ553/CV_Project](https://github.com/PhilippZ553/cine-book)
+Currently working on: [cine-book](https://github.com/PhilippZ553/cine-book)
 
 Libraries: fastAPI, sqlalchemy
 <!--
